@@ -183,109 +183,125 @@
 
   <!-- JSON-LD Schema: FAQPage -->
   <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
     {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "How many sheets of drywall do I need for a 12x12 room?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "A standard 12x12 foot room with 8-foot ceilings has 384 sq ft of wall area and 144 sq ft of ceiling area (total 528 sq ft). With standard 4x8 drywall panels (32 sq ft per sheet) and a 10% waste allowance, you will need approximately 14 sheets for the walls and 5 sheets for the ceiling, totaling 19 sheets."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Should drywall be hung horizontally or vertically on walls?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "In residential framing, hanging drywall horizontally is standard practice. Horizontal hanging creates up to 25% fewer seam feet, places the tapered joint at an ergonomic 48-inch working height, and bridges minor stud misalignments for flatter walls."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "How many buckets of drywall mud do I need per sheet?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "One standard 4.5-gallon bucket of all-purpose joint compound finishes roughly 9 to 10 sheets of 4x8 drywall (about 300 square feet) across all three coats: embedding tape, fill coat, and thin finish skim."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "What size screws should I use for 1/2-inch drywall?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Use 1-1/4 inch Type W coarse-thread drywall screws for wood framing studs. Fasteners should be placed every 12 inches along edges and every 16 inches in the field of the board. For 5/8-inch fire-rated drywall, use 1-5/8 inch screws."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "When should I choose 4x12 drywall sheets instead of 4x8?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Choose 4x12 sheets for walls longer than 12 feet to eliminate vertical butt joints completely. While 4x12 boards weigh about 78 lbs and require two people to handle safely, they dramatically reduce taping labor and produce superior seamless wall finishes."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "How do I calculate how much drywall I need?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "To calculate how much drywall you need, measure total room wall length and multiply by wall height to get gross wall square footage, then add ceiling square footage (room length multiplied by width). Subtract the area of doors and windows, then divide the net square footage by 32 for standard 4x8 sheets (or by 48 for 4x12 sheets). Finally, add a 10 percent waste buffer for cuts. You can verify total panel orders instantly with this drywall calculator."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "How many sq ft is a 4x8 sheet of drywall?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "A standard 4x8 sheet of drywall covers exactly 32 square feet (4 feet wide multiplied by 8 feet long). It is the most common sheetrock size used in residential construction."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "How much drywall do I need for 1200 square feet?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "For 1,200 square feet of surface area, you need 38 base sheets of 4x8 drywall (1,200 divided by 32). Adding a standard 10 percent waste buffer (4 sheets) requires ordering 42 sheets of 4x8 drywall. If using 4x12 sheets (48 sq ft each), you need 25 base sheets, or 28 sheets with 10 percent waste."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "How to determine what size drywall to use?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Use 4x8 sheets for rooms with short wall spans, basements, or upper floors where navigating tight stairs and hallways is difficult. Use 4x12 sheets on walls longer than 12 feet and open ceilings to eliminate vertical butt joints and reduce taping seams. For 9-foot ceilings, select 54-inch wide boards to cover the height in two horizontal rows without small filler strips."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "How to measure drywall thickness?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "To measure drywall thickness in an existing wall, remove an electrical outlet cover plate (after turning off power) and inspect the exposed edge of the drywall cutout with a tape measure or caliper. Alternatively, measure at a door jamb casing edge or drill a small pilot hole and insert a bent wire gauge. Standard residential walls measure 1/2 inch, while ceilings on wide spans and garage fire walls measure 5/8 inch."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "How many sheets of drywall do I need for a 1000 sq ft house?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "A typical 1,000 square foot single-story house has approximately 3,200 to 3,600 square feet of total wall and ceiling surface area (roughly 3 to 3.5 times the floor footprint). Dividing 3,400 sq ft by 32 sq ft per sheet equals 106 sheets. Adding a 10 percent waste allowance requires ordering approximately 115 to 120 sheets of 4x8 drywall, along with 12 to 14 buckets of joint compound. Entering floor plans into an interactive drywall calculator gives project-specific estimates."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Do I need thicker drywall for ceilings?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes, 5/8-inch drywall is recommended for ceilings, particularly when ceiling joists or roof trusses are spaced 24 inches on center, to prevent sagging between framing members. If using 1/2-inch drywall on ceilings, select panels specifically labeled as ceiling sag-resistant board and install them perpendicular to framing joists spaced no wider than 16 inches on center."
-        }
+      "@type": "Question",
+      "name": "How many drywall screws do I need per sheet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Plan on about 32 screws per 4x8 sheet, spaced 12 inches apart on ceilings and 16 inches apart on walls. Ten sheets need roughly 320 screws, covered by a 1 lb box, while 25 sheets need about 800 screws, covered by a 5 lb box."
       }
-    ]
-  }
-  </script>
+    },
+    {
+      "@type": "Question",
+      "name": "How much drywall adhesive per sheet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "One 28 oz tube of drywall adhesive covers roughly 3 sheets when applied as a continuous bead on the studs, so budget about one third of a tube per sheet. Ten sheets need about 4 tubes. Adhesive used with screws reduces fastener pops and stiffens the finished wall."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many sheets of drywall do I need for a 12x12 room?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A standard 12x12 foot room with 8-foot ceilings has 384 sq ft of wall area and 144 sq ft of ceiling area (total 528 sq ft). With standard 4x8 drywall panels (32 sq ft per sheet) and a 10% waste allowance, you will need approximately 14 sheets for the walls and 5 sheets for the ceiling, totaling 19 sheets."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should drywall be hung horizontally or vertically on walls?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In residential framing, hanging drywall horizontally is standard practice. Horizontal hanging creates up to 25% fewer seam feet, places the tapered joint at an ergonomic 48-inch working height, and bridges minor stud misalignments for flatter walls."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many buckets of drywall mud do I need per sheet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "One standard 4.5-gallon bucket of all-purpose joint compound finishes roughly 9 to 10 sheets of 4x8 drywall (about 300 square feet) across all three coats: embedding tape, fill coat, and thin finish skim."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What size screws should I use for 1/2-inch drywall?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use 1-1/4 inch Type W coarse-thread drywall screws for wood framing studs. Fasteners should be placed every 12 inches along edges and every 16 inches in the field of the board. For 5/8-inch fire-rated drywall, use 1-5/8 inch screws."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When should I choose 4x12 drywall sheets instead of 4x8?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Choose 4x12 sheets for walls longer than 12 feet to eliminate vertical butt joints completely. While 4x12 boards weigh about 78 lbs and require two people to handle safely, they dramatically reduce taping labor and produce superior seamless wall finishes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I calculate how much drywall I need?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "To calculate how much drywall you need, measure total room wall length and multiply by wall height to get gross wall square footage, then add ceiling square footage (room length multiplied by width). Subtract the area of doors and windows, then divide the net square footage by 32 for standard 4x8 sheets (or by 48 for 4x12 sheets). Finally, add a 10 percent waste buffer for cuts. You can verify total panel orders instantly with this drywall calculator."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many sq ft is a 4x8 sheet of drywall?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A standard 4x8 sheet of drywall covers exactly 32 square feet (4 feet wide multiplied by 8 feet long). It is the most common sheetrock size used in residential construction."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much drywall do I need for 1200 square feet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For 1,200 square feet of surface area, you need 38 base sheets of 4x8 drywall (1,200 divided by 32). Adding a standard 10 percent waste buffer (4 sheets) requires ordering 42 sheets of 4x8 drywall. If using 4x12 sheets (48 sq ft each), you need 25 base sheets, or 28 sheets with 10 percent waste."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How to determine what size drywall to use?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use 4x8 sheets for rooms with short wall spans, basements, or upper floors where navigating tight stairs and hallways is difficult. Use 4x12 sheets on walls longer than 12 feet and open ceilings to eliminate vertical butt joints and reduce taping seams. For 9-foot ceilings, select 54-inch wide boards to cover the height in two horizontal rows without small filler strips."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How to measure drywall thickness?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "To measure drywall thickness in an existing wall, remove an electrical outlet cover plate (after turning off power) and inspect the exposed edge of the drywall cutout with a tape measure or caliper. Alternatively, measure at a door jamb casing edge or drill a small pilot hole and insert a bent wire gauge. Standard residential walls measure 1/2 inch, while ceilings on wide spans and garage fire walls measure 5/8 inch."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many sheets of drywall do I need for a 1000 sq ft house?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A typical 1,000 square foot single-story house has approximately 3,200 to 3,600 square feet of total wall and ceiling surface area (roughly 3 to 3.5 times the floor footprint). Dividing 3,400 sq ft by 32 sq ft per sheet equals 106 sheets. Adding a 10 percent waste allowance requires ordering approximately 115 to 120 sheets of 4x8 drywall, along with 12 to 14 buckets of joint compound. Entering floor plans into an interactive drywall calculator gives project-specific estimates."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need thicker drywall for ceilings?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, 5/8-inch drywall is recommended for ceilings, particularly when ceiling joists or roof trusses are spaced 24 inches on center, to prevent sagging between framing members. If using 1/2-inch drywall on ceilings, select panels specifically labeled as ceiling sag-resistant board and install them perpendicular to framing joists spaced no wider than 16 inches on center."
+      }
+    }
+  ]
+}
+</script>
 
   <!-- JSON-LD Schema: Organization -->
   <script type="application/ld+json">
@@ -444,6 +460,10 @@
                 <a href="#toc-sheetrock-prices" class="hero-toc-link">
                   <span class="hero-toc-bullet"></span>
                   <span>Drywall Sheet Prices</span>
+                </a>
+                <a href="#toc-finishing-quantities" class="hero-toc-link">
+                  <span class="hero-toc-bullet"></span>
+                  <span>Screws, Tape, Mud and Adhesive</span>
                 </a>
                 <a href="#toc-conclusion" class="hero-toc-link">
                   <span class="hero-toc-bullet"></span>
@@ -1209,6 +1229,24 @@
           <p>
             When preparing total material orders, budget approximately <strong>$16 to $22 per 4.5-gallon bucket of joint compound</strong>, <strong>$6 to $9 per 500-foot roll of paper joint tape</strong>, and <strong>$18 to $25 per 5-lb box of drywall screws</strong>. Running room dimensions through the interactive drywall calculator computes itemized material sums automatically based on real-time panel configurations.
           </p>
+            <!-- Refresh 2026-12-11: finishing quantities intent -->
+            <h2 id="toc-finishing-quantities" style="margin-top:3rem;">Screws, Tape, Mud and Adhesive: Finishing Quantities per Sheet</h2>
+            <p>Sheet count is only half a drywall takeoff. Screws, joint tape, compound and adhesive decide whether finishing stalls mid-room, and each one scales with panel count rather than floor area. Sheetrock and gypsum board panels follow identical finishing math, so the rates below apply to every brand and thickness.</p>
+            <div class="data-table-wrapper"><table class="data-table" aria-label="Drywall Finishing Quantities Table">
+              <thead><tr><th>Material</th><th>Rate per 4x8 sheet</th><th>10 sheets</th><th>25 sheets</th></tr></thead>
+              <tbody>
+                <tr><td>Drywall screws</td><td>About 32 screws</td><td>320 screws, 1 lb box</td><td>800 screws, 5 lb box</td></tr>
+                <tr><td>Joint tape</td><td>About 16 linear ft</td><td>160 ft, 1 roll</td><td>400 ft, 2 rolls</td></tr>
+                <tr><td>Joint compound</td><td>About 0.35 gallon</td><td>3.5 gallons, 1 bucket</td><td>8.75 gallons, 2 buckets</td></tr>
+                <tr><td>Drywall adhesive</td><td>About 1/3 tube</td><td>4 tubes</td><td>9 tubes</td></tr>
+              </tbody></table></div>
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin:1.5rem 0;">
+              <div style="background:var(--bg-card);border:1px solid var(--border-color);border-radius:var(--radius-md);padding:1.25rem;"><strong>Screw spacing</strong><p style="margin:0.5rem 0 0;">Space screws 12 inches apart on ceilings and 16 inches apart on walls, keeping fasteners at least 3/8 inch from panel edges to protect the gypsum core.</p></div>
+              <div style="background:var(--bg-card);border:1px solid var(--border-color);border-radius:var(--radius-md);padding:1.25rem;"><strong>Adhesive per sheet</strong><p style="margin:0.5rem 0 0;">One 28 oz tube covers roughly 3 sheets in a continuous bead on studs. Adhesive plus screws cuts fastener pops and stiffens the finished wall.</p></div>
+              <div style="background:var(--bg-card);border:1px solid var(--border-color);border-radius:var(--radius-md);padding:1.25rem;"><strong>Panel weight check</strong><p style="margin:0.5rem 0 0;">A 4x8 sheet of 1/2 inch board weighs about 52 lbs, while 5/8 inch Type X runs near 70 lbs. Plan a second pair of hands for ceiling work.</p></div>
+            </div>
+            <p>Installation cost follows the same split: hanging labor tracks sheet count, finishing labor tracks seam length and coat count. Run the drywall calculator above for sheets and mud first, then apply these per-sheet rates to finish the shopping list in one trip.</p>
+
 
 
           <!-- Conclusion Section -->
@@ -1224,6 +1262,16 @@
           <div class="faq-list">
             
             <div class="faq-item">
+                <button class="faq-question"><span>How many drywall screws do I need per sheet?</span><span class="faq-icon">+</span></button>
+                <div class="faq-answer"><p>Plan on about 32 screws per 4x8 sheet, spaced 12 inches apart on ceilings and 16 inches apart on walls. Ten sheets need roughly 320 screws, covered by a 1 lb box, while 25 sheets need about 800 screws, covered by a 5 lb box.</p></div>
+              </div>
+
+              <div class="faq-item">
+                <button class="faq-question"><span>How much drywall adhesive per sheet?</span><span class="faq-icon">+</span></button>
+                <div class="faq-answer"><p>One 28 oz tube of drywall adhesive covers roughly 3 sheets when applied as a continuous bead on the studs, so budget about one third of a tube per sheet. Ten sheets need about 4 tubes. Adhesive used with screws reduces fastener pops and stiffens the finished wall.</p></div>
+              </div>
+
+              <div class="faq-item">
               <button class="faq-question">
                 <span>How many sheets of drywall do I need for a 12x12 room?</span>
                 <span class="faq-icon">+</span>
