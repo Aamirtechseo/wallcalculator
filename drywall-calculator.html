@@ -130,6 +130,23 @@
 .crumbs a:hover{color:var(--brand-primary);text-decoration:underline}
 .crumbs-sep{margin:0 0.45rem;color:var(--text-dim)}
 .crumbs-current{color:var(--text-muted);font-weight:600}
+
+.eeat-byline{display:flex;align-items:center;gap:0.9rem;margin:0 0 1.4rem;text-align:left}
+.eeat-avatars{display:flex;flex-shrink:0}
+.eeat-avatars img{width:52px;height:52px;border-radius:50%;object-fit:cover;border:2px solid var(--brand-primary)}
+.eeat-avatars img+img{margin-left:-14px;border-color:var(--brand-accent)}
+.eeat-meta{font-size:0.85rem;color:var(--text-muted);line-height:1.55}
+.eeat-meta a{color:var(--brand-primary);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+[data-theme="light"] .eeat-meta a{color:#0284C7}
+.eeat-updated{display:block;font-size:0.78rem;color:var(--text-dim)}
+.team-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;margin:1.5rem 0 2rem}
+.team-card{background:var(--bg-card);border:1px solid var(--border-color);border-radius:var(--radius-lg);padding:1.5rem;text-align:center}
+.team-card img{width:110px;height:110px;border-radius:50%;object-fit:cover;border:3px solid var(--brand-primary);margin-bottom:0.9rem}
+.team-card h3{margin:0 0 0.2rem !important}
+.team-role{font-size:0.8rem;font-weight:700;text-transform:uppercase;letter-spacing:0.07em;color:var(--brand-primary);margin-bottom:0.7rem}
+[data-theme="light"] .team-role{color:#0284C7}
+.team-card p{font-size:0.92rem}
+@media (max-width:640px){.team-grid{grid-template-columns:1fr}.eeat-byline{justify-content:center}}
 </style>
 
   <!-- JSON-LD Schema: WebApplication -->
@@ -314,6 +331,29 @@
     "description": "Free contractor-grade framing, drywall, and structural wall calculators."
   }
   </script>
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "url": "https://wallcalculator.app/drywall-calculator",
+  "author": {
+    "@type": "Person",
+    "name": "James Carter",
+    "jobTitle": "Construction Estimator",
+    "image": "https://wallcalculator.app/images/james-carter.webp",
+    "url": "https://wallcalculator.app/about#james-carter"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "name": "Michael Turner",
+    "jobTitle": "Editorial Reviewer",
+    "image": "https://wallcalculator.app/images/michael-turner.webp",
+    "url": "https://wallcalculator.app/about#michael-turner"
+  },
+  "lastReviewed": "2026-12-31"
+}
+  </script>
 </head>
 <body>
 
@@ -384,6 +424,18 @@
             <h1 class="hero-title">
               <span class="accent">Drywall Calculator</span>: Instant Takeoff &amp; Cost
             </h1>
+            <div class="eeat-byline">
+              <div class="eeat-avatars">
+                <img src="/images/james-carter.webp" alt="James Carter" width="52" height="52" loading="lazy">
+                <img src="/images/michael-turner.webp" alt="Michael Turner" width="52" height="52" loading="lazy">
+              </div>
+              <div class="eeat-meta">
+                <span class="eeat-updated">Last reviewed: December 31, 2026</span>
+                Created by <a href="/about#james-carter">James Carter</a>, Construction Estimator<br>
+                Reviewed by <a href="/about#michael-turner">Michael Turner</a>, Editorial Reviewer
+              </div>
+            </div>
+
             
             <p class="hero-subtitle">
               Butt joint errors, excessive seam taping, and mud shortages can quickly inflate sheetrock finishing costs and prolong job site schedules. Whether hanging gypsum board in a single bedroom, basement buildout, or full residential remodel, this interactive drywall calculator determines exact 4x8 and 4x12 panels, joint compound buckets, screws, and tape with live staggered panel blueprints.
